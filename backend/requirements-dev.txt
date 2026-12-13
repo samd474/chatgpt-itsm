@@ -54,7 +54,7 @@ click-repl==0.4.1
     # via
     #   -c requirements.txt
     #   celery
-django==6.1.2
+django==6.1.4
     # via
     #   -c requirements.txt
     #   -r requirements.in
