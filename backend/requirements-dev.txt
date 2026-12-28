@@ -96,7 +96,7 @@ factory-boy==3.3.3
     # via -r requirements-dev.in
 faker==40.44.0
     # via factory-boy
-gunicorn==26.2.0
+gunicorn==27.0.1
     # via
     #   -c requirements.txt
     #   -r requirements.in
